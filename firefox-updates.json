@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "raft-server-merge@csylang.uk": {
+      "updates": [
+        {
+          "version": "0.3.3",
+          "update_link": "https://github.com/ylang-ylang/raft-merge-releases/releases/download/desktop-v0.3.3/raft-server-merge.xpi",
+          "update_hash": "sha256:1f346d348384261e997590fc53e6a4afb71d9c4e9eb5b5cc622ff51891acbe2c",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
