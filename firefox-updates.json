@@ -21,6 +21,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "0.3.5",
+          "update_link": "https://github.com/ylang-ylang/raft-merge-releases/releases/download/desktop-v0.3.5/raft-server-merge.xpi",
+          "update_hash": "sha256:cf32d8b1b4144d6ec0c18b941196769a1adfd21fa5e8d923347af4f746cc759f",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
